@@ -1,0 +1,23 @@
+# Core Web Framework
+gradio>=4.0.0
+
+# Data Processing
+pandas==2.2.2
+numpy==1.26.4
+
+# Machine Learning & NLP
+scikit-learn==1.5.1
+sentence-transformers==3.0.1
+
+# Deep Learning Backend (for sentence-transformers)
+torch==2.3.1
+transformers==4.44.2
+
+# Visualization
+matplotlib==3.9.2
+seaborn==0.13.2
+
+# Additional Dependencies
+Pillow==10.4.0
+requests==2.32.3
+tqdm==4.66.5
